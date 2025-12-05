@@ -8,7 +8,8 @@ print(d)
 print(d.pop(1))
 d.remove(2)
 print(d)
-d.clear()
+#d.clear()
 print(d)
-del d2
-print(d2)
+
+d.insert(2,"Indian")
+print(d)
