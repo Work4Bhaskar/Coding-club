@@ -13,3 +13,6 @@ print(d)
 
 d.insert(2,"Indian")
 print(d)
+for i in d:
+    print(i)
+
